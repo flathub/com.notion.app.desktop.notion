@@ -24,8 +24,8 @@ modules:
       - cp -r bin lib share /app/
     sources:
       - type: archive
-        url: https://app.linux-packages.notion.com/flathub/7.46.0/notion-desktop-7.46.0-linux-x86_64-22d238f236f9.tar.gz
-        sha256: 22d238f236f92b2d681b2a3feb2f71fdb5dbb34ff5ece29ee1c72d9da901988e
+        url: https://app.linux-packages.notion.com/flathub/7.49.0/notion-desktop-7.49.0-linux-x86_64-20f1aa554f5a.tar.gz
+        sha256: 20f1aa554f5a67e43af5be0f3557babfa8f6828447d408875ff78e34d231bb90
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -33,8 +33,8 @@ modules:
           version-query: .version
           url-query: .architectures.x86_64.url
       - type: archive
-        url: https://app.linux-packages.notion.com/flathub/7.46.0/notion-desktop-7.46.0-linux-aarch64-d997ff3b7f90.tar.gz
-        sha256: d997ff3b7f902a4436af499aa44de7f17143604841755212689702eac75aa501
+        url: https://app.linux-packages.notion.com/flathub/7.49.0/notion-desktop-7.49.0-linux-aarch64-9a776f184a30.tar.gz
+        sha256: 9a776f184a306141d60a447905d0678e314411fc1d4b7dd6b3ad792a9f353b98
         only-arches: [aarch64]
         x-checker-data:
           type: json
